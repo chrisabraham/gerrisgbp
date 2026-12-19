@@ -23,7 +23,7 @@ img{max-width:100%;height:auto}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:1rem;top:.5rem;background:#fff;padding:.5rem;z-index:9}
 /* header */
-header.site{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--rule);z-index:5}
+header.site{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--rule);z-index:5}
 .hwrap{display:flex;align-items:center;gap:.8rem;padding:.65rem 0}
 .hwrap>a{flex:none;line-height:0}
 .hwrap img{height:46px;width:auto;max-width:150px}
